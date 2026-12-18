@@ -47,10 +47,9 @@ for cat, slug, ico, items in data:
 
 today = datetime.datetime.now().strftime("%d.%m.%Y")
 html = re.sub(r"на \d{2}\.\d{2}\.\d{4}", f"на {today}", html)
-
-with open("index.html", "w", encoding="utf-8") as f:
-    f.write(html)html = html.replace("+7 901 353-54-04", "+7 926 474-11-00").replace("tel:+79013535404", "tel:+79264741100").replace('"telephone":"+79013535404"', '"telephone":"+79264741100"')
+    html = html.replace("+7 901 353-54-04", "+7 926 474-11-00").replace("tel:+79013535404", "tel:+79264741100").replace('"telephone":"+79013535404"', '"telephone":"+79264741100"')
 with open("index.html", "w", encoding="utf-8") as f:
     f.write(html)
+
 
 
